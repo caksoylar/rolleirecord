@@ -24,7 +24,7 @@ const FrameModal = {
       .addEventListener("submit", (e) => this._submitForm(e));
 
     this.element
-      .querySelector(".duplicate-btn")
+      .querySelector(".clone-btn")
       .addEventListener("click", () => this.openAddModal(this.currentRowId));
 
     // Cancel button
@@ -370,7 +370,7 @@ const FrameModal = {
       this._updateReverseGeocode(locationInput);
     }
 
-    this.element.querySelector(".duplicate-btn").style.display = isEditMode
+    this.element.querySelector(".clone-btn").style.display = isEditMode
       ? ""
       : "none";
 
