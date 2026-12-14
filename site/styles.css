@@ -102,8 +102,9 @@ body {
   font-family: var(--font-family);
   color: var(--color-text);
   background-color: var(--color-bg);
-  padding: max(0.8rem, env(safe-area-inset-top, 0px))
-    max(0.8rem, env(safe-area-inset-right, 0px)) 0.8rem
+  padding: calc(max(0.8rem, env(safe-area-inset-top, 0px)) + 18px)
+    max(0.8rem, env(safe-area-inset-right, 0px))
+    max(0.8rem, env(safe-area-inset-bottom, 0px))
     max(0.8rem, env(safe-area-inset-left, 0px));
   line-height: 1.5;
   max-width: 600px;
@@ -131,7 +132,7 @@ body > header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 0.8rem;
+  margin-bottom: 0.4rem;
 }
 
 body.main-page > header {

@@ -1,4 +1,4 @@
-const CACHE_NAME = "rolleirecord-v53";
+const CACHE_NAME = "rolleirecord-v54";
 const REFRESH_ASSETS_MESSAGE = "refresh-assets";
 const ASSETS = [
   "./",
