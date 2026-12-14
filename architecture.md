@@ -44,6 +44,18 @@ Each file may reference globals defined by any earlier script.
 
 ---
 
+## Shared Page Layout
+
+All four HTML entry points use a fixed, full-width `.top-bar` header with an
+opaque `--color-surface` background. Its `.top-bar-content` wrapper centers the
+controls within the same 600px width as the page. `styles.css` shares
+`--top-bar-height` between the bar and the body's top padding, including the
+top safe-area inset, so content starts below the bar. The main page's remaining
+height is a two-row grid for the update banner and main content; secondary
+pages scroll normally beneath the fixed bar. Modal overlays remain above it.
+
+---
+
 ## Module / Global Dependency Graph
 
 ```mermaid
